@@ -78,7 +78,7 @@ print("pandas version:", pd.__version__)
 ```
 
 ``` output
-pandas version: 3.1.1
+pandas version: 3.1.2
 ```
 
 ## Loading the data
